@@ -91,4 +91,6 @@ elegir(LOGOS.find(l=>l.id===location.hash.slice(1))||actual);
 // ---- Medidas para producción (v5) ----
 const {iniciarMedidas}=await import('./medidas.mjs');
 await iniciarMedidas({THREE,layout,updateLogos,view,renderer,scene,camera,controls,getTex:()=>tex,getLogo:()=>actual,setOnLogo:f=>{onLogo=f;}});
+if(garment){document.querySelector('.picker-wrap').hidden=false;document.querySelector('.prod').hidden=false;document.getElementById('espera').hidden=true;}
+else{const e=document.getElementById('espera');if(e)e.textContent='La vista 3D no cargó en este dispositivo. Abre esta página en otro navegador o en una computadora para elegir tu logo y medidas.';}
 window.__camisa={THREE,scene,camera,controls,ray,layout,get garment(){return garment},get meshes(){return meshes},get tex(){return tex},updateLogos,view};

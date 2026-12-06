@@ -45,3 +45,5 @@
 #empty img{max-height:78%;object-fit:contain}
 @media(max-width:760px){header{padding:14px 16px}header span{display:none}aside{padding:22px 16px 40px}h1{font-size:36px;margin:8px 0 14px}
  .views button{flex:1 1 auto}.acciones button{width:100%}.dibujo{gap:6px}.ctl input[type=number]{width:70px}}
+
+.espera{font-size:13px;color:#776c5d;border-top:1px solid var(--line);padding-top:18px;margin-top:24px}
