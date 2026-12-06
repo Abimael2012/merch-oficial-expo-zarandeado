@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Merch oficial · Expo del Pescado Zarandeado 2026</title>
+<meta name="description" content="Camisa oficial de la Expo del Pescado Zarandeado 2026: elige el logo de tu restaurante, tu talla y acomoda los logos en 3D.">
+<meta name="theme-color" content="#f8f3e9">
+<link rel="icon" href="logo_evento.png">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<header><a href="#">EXPO DEL PESCADO ZARANDEADO</a><span>MERCH OFICIAL · 2026</span></header>
+<main><section class="stage" id="stage"><canvas id="canvas" aria-label="Camisa tridimensional: arrastra para girar y usa la rueda para acercar"></canvas>
+<div id="empty"><img src="camisa_sin_logos.jpg" alt="Camisa blanca de manga larga, sin logos"><p id="emptyMsg">Cargando la camisa en 3D…</p></div><p class="status" id="status" role="status">Cargando la camisa en 3D…</p><span class="gesture">Arrastra para girar · Pellizca o usa la rueda para acercar</span></section>
+<aside><p class="eyebrow" id="eyebrow">MERCH OFICIAL</p><h1>Una camisa.<br>Dos identidades.</h1><p>Camisa blanca de manga larga: el logo de tu restaurante en el pecho y el emblema de la Expo en la espalda. Elige tu logo y tu talla, y acomoda los logos como más te guste. <strong>Es una vista de referencia</strong>: no envía nada.</p>
+<input id="file" type="file" accept=".glb" hidden><div class="views"><button data-view="front" disabled>Frente</button><button data-view="back" disabled>Espalda</button><button data-view="three" disabled>Vista ¾</button><button id="spin" disabled aria-pressed="false">Giro automático</button></div>
+<div class="views"><button id="chest" disabled>Acercar al pecho</button><button id="back" disabled>Acercar a espalda</button></div>
+<details hidden><summary>Ajustar la aplicación de los logos</summary><p>Si el frente está invertido, cambia la orientación. Para recolocar un logo, activa su botón y toca la tela.</p>
+<label>Orientación de la camisa <input id="yaw" type="range" min="0" max="360" step="90" value="0" disabled></label>
+<div class="views"><button id="placeFront" disabled>Ubicar pecho</button><button id="placeBack" disabled>Ubicar espalda</button></div>
+<label>Ancho del logo del pecho <input id="frontSize" type="range" min="0.12" max="0.5" step="0.01" value="0.26" disabled></label>
+<label>Ancho del logo de espalda <input id="backSize" type="range" min="0.35" max="1.1" step="0.01" value="0.72" disabled></label>
+<label><input id="white" type="checkbox" disabled> Tela blanca mate</label><button id="save" disabled>Guardar ajustes</button></details>
+<div class="picker-wrap"><p class="picker-title">Logo del pecho · elige el restaurante</p><div class="logo-picker" id="logoPicker" role="group" aria-label="Logo del pecho"></div><p class="picker-note">La espalda lleva siempre el logo oficial de la Expo.</p></div>
+<section class="prod" aria-labelledby="prodTit">
+<p class="eyebrow">MEDIDAS PARA PRODUCCIÓN</p>
+<h2 id="prodTit">Tu talla y la posición de los logos</h2>
+<p>Todo está en <strong>centímetros reales de la camisa</strong>. La camisa en 3D y el dibujo cambian con cada valor. Si quieres, guarda una imagen con tu diseño y sus medidas.</p>
+<div id="medidas"></div>
+
+<div class="views acciones"><button id="guardar" class="primario">Guardar imagen de mi camisa</button><button id="restablecer">Restablecer recomendado</button></div>
+<p class="estado-envio" id="estadoEnvio" role="status"></p>
+<details class="tabla"><summary>Ver el resumen de mis medidas</summary><pre id="resumen"></pre></details>
+</section>
+<p class="footnote">Medidas orientativas: el tamaño final se confirma con el proveedor y con una camisa real de la talla. El modelo 3D es de talla única; al cambiar de talla se ajusta la proporción del logo.</p>
+<p class="footnote">Modelo: <a href="https://sketchfab.com/3d-models/realistic-dress-shirt-8f4a3d4214f04faf9de3995b7ab657c0" target="_blank" rel="noopener">Realistic Dress Shirt · MotionStudioArts</a>, CC BY. Adaptación de materiales y aplicación de los logos de la Expo.</p></aside></main><script type="module" src="app.mjs"></script></html>

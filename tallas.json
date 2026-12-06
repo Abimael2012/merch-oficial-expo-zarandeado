@@ -1,0 +1,10 @@
+{
+ "nota": "Medidas orientativas de una camisa de vestir de manga larga, corte regular, medida en plano (prenda acostada). Reemplazar con la tabla del proveedor antes de producir.",
+ "tallas": [
+  {"talla": "CH",  "pecho": 52, "largo": 75, "hombros": 44, "manga": 62},
+  {"talla": "M",   "pecho": 55, "largo": 77, "hombros": 46, "manga": 63},
+  {"talla": "G",   "pecho": 58, "largo": 79, "hombros": 48, "manga": 64},
+  {"talla": "XG",  "pecho": 61, "largo": 81, "hombros": 50, "manga": 65},
+  {"talla": "XXG", "pecho": 64, "largo": 83, "hombros": 52, "manga": 66}
+ ]
+}

@@ -1,0 +1,79 @@
+[
+ {
+  "id": "palma_real",
+  "nombre": "Palma Real",
+  "archivo": "logos/palma_real.webp",
+  "w": 1200,
+  "h": 974
+ },
+ {
+  "id": "marea",
+  "nombre": "Marea",
+  "archivo": "logos/marea.webp",
+  "w": 1200,
+  "h": 695
+ },
+ {
+  "id": "pacifico_azul",
+  "nombre": "Pacífico Azul",
+  "archivo": "logos/pacifico_azul.webp",
+  "w": 1200,
+  "h": 891
+ },
+ {
+  "id": "marinero_del_real",
+  "nombre": "Marinero del Real",
+  "archivo": "logos/marinero_del_real.webp",
+  "w": 1200,
+  "h": 449
+ },
+ {
+  "id": "boca_del_rio",
+  "nombre": "Boca del Río",
+  "archivo": "logos/boca_del_rio.webp",
+  "w": 1200,
+  "h": 449
+ },
+ {
+  "id": "brisas_de_escalera",
+  "nombre": "Brisas de Escalera",
+  "archivo": "logos/brisas_de_escalera.webp",
+  "w": 1199,
+  "h": 1200
+ },
+ {
+  "id": "oasis_de_escalera",
+  "nombre": "Oasis de Escalera",
+  "archivo": "logos/oasis_de_escalera.webp",
+  "w": 1200,
+  "h": 499
+ },
+ {
+  "id": "costa_dorada",
+  "nombre": "Costa Dorada",
+  "archivo": "logos/costa_dorada.webp",
+  "w": 1200,
+  "h": 872
+ },
+ {
+  "id": "mariscos_el_chivo",
+  "nombre": "Mariscos El Chivo",
+  "archivo": "logos/mariscos_el_chivo.webp",
+  "w": 1200,
+  "h": 616
+ },
+ {
+  "id": "sobre_las_olas",
+  "nombre": "Sobre las Olas",
+  "archivo": "logos/sobre_las_olas.webp",
+  "w": 1200,
+  "h": 1009
+ },
+ {
+  "id": "pena_del_real",
+  "nombre": "Peña del Real",
+  "archivo": "logos/pena_del_real.webp",
+  "w": 1200,
+  "h": 355
+ }
+]

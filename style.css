@@ -1,0 +1,47 @@
+:root{--cream:#f8f3e9;--brown:#45240e;--teal:#056575;--orange:#ef6310;--line:#ddd3c3}*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--brown);font:16px/1.55 system-ui,sans-serif}header{padding:22px 4vw;display:flex;justify-content:space-between;border-bottom:1px solid var(--line);font-size:11px;letter-spacing:1.8px}a{color:inherit;text-decoration:none}main{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(310px,1fr);min-height:calc(100vh - 64px)}.stage{position:sticky;top:0;height:calc(100vh - 65px);min-height:540px;background:#e9e6df;overflow:hidden}canvas{display:block;width:100%;height:100%;touch-action:none}aside{padding:45px clamp(24px,4vw,72px)}h1{font:400 clamp(38px,4vw,62px)/1.05 Georgia,serif;letter-spacing:-2px;margin:15px 0 25px}.eyebrow{color:var(--teal);font-size:10px;letter-spacing:2px;font-weight:700}aside>p{max-width:44ch}button,.upload{border:1px solid var(--line);background:transparent;color:var(--brown);font:600 13px system-ui;border-radius:3px;padding:13px 15px;cursor:pointer;min-height:44px}button:disabled{opacity:.4;cursor:not-allowed}button:hover:enabled{border-color:var(--teal)}button:focus-visible,.upload:focus-within,input:focus-visible{outline:3px solid var(--orange);outline-offset:3px}.upload{display:block;background:var(--teal);color:white;text-align:center;margin:28px 0 9px}.upload input{display:block;width:100%;margin-top:9px;font-size:12px}small{font-size:12px;color:#776c5d;display:block}.views{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}details{border-top:1px solid var(--line);padding-top:20px;margin-top:25px;font-size:13px}summary{cursor:pointer;font-weight:600}details label{display:block;margin:15px 0}input[type=range]{width:100%;accent-color:var(--teal)}.swatches{display:flex;gap:30px;align-items:center;margin-top:32px;padding-top:26px;border-top:1px solid var(--line)}.swatches img{width:95px;height:100px;object-fit:contain}.footnote{font-size:11px;color:#776c5d}.status{position:absolute;top:18px;left:20px;right:20px;font-size:12px;pointer-events:none;background:#ffffffd9;padding:9px 13px;width:fit-content}.gesture{position:absolute;bottom:17px;left:20px;right:20px;font-size:11px;text-align:center;color:#655e54;pointer-events:none}#empty{position:absolute;inset:80px 25px;display:grid;align-content:center;gap:15px;text-align:center;color:#776c5d;font-size:12px}#empty img{width:100%;max-height:65vh;object-fit:contain}#empty[hidden]{display:none}[aria-pressed=true]{background:var(--teal);color:white}@media(max-width:760px){header{font-size:9px;gap:15px}main{display:block}.stage{position:relative;height:65vh;min-height:420px}aside{padding:28px 22px}h1{font-size:42px}.gesture{font-size:10px}}
+
+/* v4: selector del logo del pecho */
+.picker-wrap{margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}
+.picker-title{font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px}
+.logo-picker{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
+.logo-picker button{display:flex;flex-direction:column;align-items:center;gap:6px;padding:8px 6px;background:#fff;border:1px solid var(--line);border-radius:10px;cursor:pointer;font:inherit;font-size:11px;line-height:1.2;color:inherit;text-align:center;min-height:44px}
+.logo-picker button img{width:100%;height:54px;object-fit:contain}
+.logo-picker button[aria-pressed="true"]{border-color:currentColor;box-shadow:0 0 0 2px currentColor}
+.logo-picker button:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.picker-note{font-size:12px;opacity:.7;margin:12px 0 0}
+
+/* v5: medidas para producción */
+.prod{margin-top:30px;padding-top:24px;border-top:1px solid var(--line)}
+.prod h2{font:400 26px/1.15 Georgia,serif;margin:8px 0 10px}
+.prod fieldset{border:1px solid var(--line);border-radius:8px;padding:12px 14px 4px;margin:16px 0}
+.prod legend{font-weight:700;font-size:13px;padding:0 6px;color:var(--teal)}
+.ctl{display:block;margin:10px 0 14px;font-size:13px}
+.ctl label,.ctl>label{display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:600}
+.ctl .num{display:inline-flex;align-items:center;gap:4px;font-weight:400;white-space:nowrap}
+.ctl input[type=number]{width:74px;padding:8px;border:1px solid var(--line);border-radius:4px;font:inherit;font-size:15px;background:#fff;color:inherit}
+.ctl input[type=range]{width:100%;margin:8px 0 2px;accent-color:var(--teal);min-height:28px}
+.ctl input[type=text],.ctl select{display:block;width:100%;margin-top:6px;padding:10px;border:1px solid var(--line);border-radius:4px;font:inherit;font-size:15px;background:#fff;color:inherit}
+.ctl>input[type=number]{display:block;margin-top:6px}
+.info{font-size:12.5px;color:#5d5246;margin:4px 0 8px}
+.dibujo{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0;color:var(--brown)}
+.dibujo svg{width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:8px}
+.dibujo .cota{stroke:#ef6310;stroke-width:1.2;marker-start:url(#fl);marker-end:url(#fl)}
+.dibujo .cota.c2{stroke:#056575}
+.dibujo text{font:700 9px system-ui;fill:#ef6310}
+.dibujo text.tit{fill:#776c5d;font-size:8px;letter-spacing:1px;text-anchor:middle}
+.tabla{font-size:13px;margin:8px 0}
+.tabla table{border-collapse:collapse;width:100%;margin:8px 0;font-size:13px}
+.tabla th,.tabla td{border-bottom:1px solid var(--line);padding:6px 4px;text-align:center}
+.tabla th small{display:inline;font-weight:400}
+.tabla tr.sel td{background:#e6f1f2;font-weight:700}
+.tabla pre{white-space:pre-wrap;font:12.5px/1.5 ui-monospace,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px}
+.acciones .primario{background:#1f8f4e;border-color:#1f8f4e;color:#fff}
+.estado-envio{font-size:13px;color:var(--teal);min-height:1.2em}
+/* v5: en celular la camisa se queda fija arriba mientras se ajustan las medidas */
+@media(max-width:760px){.stage{position:sticky;top:0;z-index:5;height:44vh;min-height:300px;box-shadow:0 6px 14px rgba(69,36,14,.12)}.status{font-size:11px}}
+
+/* merch_web: carga y celular */
+#empty p{font-size:13px}
+#empty img{max-height:78%;object-fit:contain}
+@media(max-width:760px){header{padding:14px 16px}header span{display:none}aside{padding:22px 16px 40px}h1{font-size:36px;margin:8px 0 14px}
+ .views button{flex:1 1 auto}.acciones button{width:100%}.dibujo{gap:6px}.ctl input[type=number]{width:70px}}
